@@ -26,6 +26,7 @@ Before changing code:
 
 * inspect the relevant code and surrounding context
 * discover repository-local instructions and conventions
+* read `CODING_STANDARDS.md` or `CONTRIBUTING.md` when the repository has one — review checks the change against it
 * inspect existing tooling, scripts, tests, and configuration
 * prefer information available from the repository over assumptions
 
